@@ -11,8 +11,6 @@ fibonacci-website
 │   ├── fibonacci_generator.py # Contains Fibonacci generator functions and classes
 │   └── ui
 │       └── app.py            # User interface for the application
-├── assets
-│   └── styles.py             # Styles and themes for the Tkinter application
 ├── requirements.txt          # Project dependencies
 └── README.md                 # Documentation for the project
 ```
@@ -21,7 +19,7 @@ fibonacci-website
 
 1. Clone the repository:
    ```
-   git clone <repository-url>
+   git clone https://github.com/Dimuth-Basuru/Hex_Softwares-Fibonacci.git
    cd fibonacci-website
    ```
 
@@ -37,19 +35,19 @@ fibonacci-website
    python src/main.py
    ```
 
-2. The application window will open, allowing you to interact with the Fibonacci generator functionalities.
+2. The application window will open with a dark-themed GUI featuring three tabs.
 
 ## Features
 
-- Generate the first N Fibonacci numbers.
-- Generate Fibonacci numbers up to a specified maximum value.
-- Check if a given number is a Fibonacci number.
-- Retrieve the nth Fibonacci number using a recursive method.
+- 📊 Generate the first N Fibonacci numbers
+- 📈 Generate Fibonacci numbers up to a maximum value
+- ✓ Check if a number is a Fibonacci number
+- Modern dark theme UI with Tkinter
 
 ## Contributing
 
-Contributions are welcome! Please feel free to submit a pull request or open an issue for any suggestions or improvements.
+Contributions are welcome! Please feel free to submit a pull request or open an issue.
 
 ## License
 
-This project is licensed under the MIT License. See the LICENSE file for more details.
+This project is licensed under the MIT License.
